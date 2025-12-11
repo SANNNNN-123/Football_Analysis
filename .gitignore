@@ -1,0 +1,46 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local settings
+.env
+.env.*
+.venv/
+venv/
+env/
+myenv/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Model weights and generated outputs
+*.pt
+*.pth
+models/
+runs/
+input_videos/
+output_videos/
+yolov8n.pt
+
+# Training datasets (keep config file)
+training/football-players-detection-1/football-players-detection-1/
+!training/football-players-detection-1/data.yaml
+
+# OS-specific noise
+.DS_Store
+Thumbs.db
+
+*.mp4
+
+myenv/

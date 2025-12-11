@@ -1,0 +1,18 @@
+
+1) important to create virtual environment for each project such as they using different library for diff project
+py -m venv myenv
+
+2) activate the script
+.\myenv\Scripts\activate
+
+3)install library you wanted
+pip install pandas
+
+
+How to deploy as desktop app
+in command prompt
+1) script.py is the python file name
+pyinstaller script.py
+
+2) rename the filename what you want 
+pyinstaller --name=filename --onefile --windowed main.py
